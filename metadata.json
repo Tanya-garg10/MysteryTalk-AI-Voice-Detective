@@ -1,0 +1,6 @@
+{
+  "name": "MysteryTalk",
+  "description": "Real-time voice AI detective and interactive mystery game host.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

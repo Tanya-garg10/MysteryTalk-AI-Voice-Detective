@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .bg-dark-canvas {
+    background-color: #080808;
+  }
+  .bg-dark-panel {
+    background-color: #0a0a0a;
+  }
+  .bg-dark-footer {
+    background-color: #050505;
+  }
+  .text-gold {
+    color: #c9a050;
+  }
+  .border-gold {
+    border-color: #c9a050;
+  }
+  .border-hairline {
+    border-color: rgba(255, 255, 255, 0.08);
+  }
+  .bg-gold-subtle {
+    background-color: rgba(201, 160, 80, 0.08);
+  }
+}
