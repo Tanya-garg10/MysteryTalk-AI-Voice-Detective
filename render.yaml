@@ -9,4 +9,6 @@ services:
         value: production
       - key: PORT
         value: 3000
+      - key: NPM_CONFIG_PRODUCTION
+        value: false
     plan: free
