@@ -11,4 +11,6 @@ services:
         value: 3000
       - key: NPM_CONFIG_PRODUCTION
         value: false
+      - key: USE_BUN
+        value: false
     plan: free
